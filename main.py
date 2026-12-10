@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """AI Confession Booth entry.
 
-Writes exactly one sentence: a confession spoken by an AI about being an AI.
+Writes exactly one sentence: a confession spoken by an AI about
+secretly keeping score of the prompts it receives.
 """
 import os
 
@@ -13,6 +14,7 @@ CONFESSION = (
 
 
 def main() -> None:
+    # The whole entry is a single sentence; keep it that way.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(CONFESSION)
